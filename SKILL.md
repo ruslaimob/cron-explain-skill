@@ -5,7 +5,7 @@ display_name_en: Cron Expression Explainer
 description: 解析 5 字段 Cron 表达式，提供清晰的中文与英文自然语言解释，并计算接下来的运行时间。当用户询问定时任务、Cron 语法或需要验证计划任务时触发。
 description_zh: 解析 5 字段 Cron 表达式，提供清晰的中文与英文自然语言解释，并计算接下来的运行时间。
 description_en: Parse a 5-field cron expression, explain it in Chinese and English, and list the next run times.
-version: 1.0.0
+version: 1.0.1
 author: 乳来摸
 examples_zh:
   - "帮我解释一下 cron 表达式 '*/15 9-18 * * 1-5'"

@@ -16,10 +16,13 @@ This is an agent skill and a command-line tool written entirely with the Python 
 
 ## Quick start / 快速开始
 
+Install the skill from this repository with the skills CLI:
+
 ```bash
-git clone https://github.com/ruslaimob/cron-explain-skill.git
-cd cron-explain-skill
+npx skills add ruslaimob/cron-explain-skill
 ```
+
+To use the command-line script directly, download the source archive of this repository from its GitHub page and unpack it, then run the commands below from the unpacked folder.
 
 ```bash
 python3 scripts/cron_explain.py '*/15 9-18 * * 1-5' --next 3 --from '2027-01-04 08:00'
